@@ -1,0 +1,25 @@
+
+# Java compiled files
+*.class
+
+# Maven build output
+target/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.java~
+
+# Lock files
+.LCK*
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
